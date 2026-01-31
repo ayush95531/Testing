@@ -1,0 +1,21 @@
+div{
+    width:200px;
+    height: 200px;
+ border-radius: 50%;
+ border:20px solid green;
+ border-top:20px solid blue;
+ animation-name: animaterotate;
+ animation-duration:3s;
+ animation-timing-function: ease-in;
+ animation-delay:0s;
+ animation-iteration-count: infinite;
+ animation-direction: normal;
+}
+@keyframes animaterotate{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}

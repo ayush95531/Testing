@@ -1,0 +1,25 @@
+ul{
+    background-color: pink;
+    display: flex;
+    justify-content: space-evenly;
+ }
+a {
+    text-decoration: none;
+    
+}
+li{
+    list-style-type:none;
+    }
+    #one{
+        background-color: red;
+        height: 100px;
+        width: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    #two{
+        background-color: blue;
+        height: 50px;
+        width: 50px;
+    }

@@ -1,0 +1,22 @@
+div{
+    background-color: black;
+    height: 60px;
+    display: flex;
+    justify-content: space-evenly;
+}
+a{
+color: white;
+}
+#logo{
+    font-size: 25px;
+    color: orange;
+}
+button{
+    color: white;
+    background-color: orange;
+
+}
+
+
+
+
